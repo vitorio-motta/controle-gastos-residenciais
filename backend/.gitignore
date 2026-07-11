@@ -1,0 +1,14 @@
+## .NET
+bin/
+obj/
+*.user
+
+## Banco de dados SQLite (dado local, não deve ir para o repositório)
+*.db
+*.db-shm
+*.db-wal
+
+## IDEs
+.vs/
+.idea/
+*.suo
